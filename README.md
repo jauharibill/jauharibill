@@ -1,7 +1,7 @@
 <h1 align="center">Bill Tanthowi Jauhari</h1>
 
 <p align="center">
-  Backend engineer at <b>Qiscus</b>, building omnichannel messaging systems.<br>
+  Sr. Software Engineer at <b>Qiscus</b>, building omnichannel messaging systems.<br>
   On the side I build small, sharp tools for developers who work with AI coding agents.
 </p>
 
